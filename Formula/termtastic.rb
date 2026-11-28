@@ -7,22 +7,22 @@ class Termtastic < Formula
   on_macos do
     on_arm do
       url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-aarch64-apple-darwin.tar.gz"
-      sha256 "bb8fe9dc825aa000b16a4fcc33f2e5d65feaeaf4a3628af3a3cf0f9a719dd90f"
+      sha256 "533d9e08c6095033347be462e9bb436feae68f9d0eb4e99121b51bc1f8198a53"
     end
     on_intel do
       url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-x86_64-apple-darwin.tar.gz"
-      sha256 "b9a8c9b078a2f7e8329a96a75d3b1bc39d1f5d26cab3875235cb42fd2dc88844"
+      sha256 "715939f45595358ca36c36a53766b552fec78ffb01b2dbfb6adef7728e7c6303"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "24bb97ee3bb3982fe3fea2a172c29c95095c7526acb9300b0c1acc0603075d2b"
+      sha256 "cb22d9848363d8d4ffa1e44f0aeeb6424f48b9b903f7aca39d195f96446d264c"
     end
     on_intel do
       url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "63e5975749e275f41201f6c95581f7fdf7b37283f524f38593ba383636f0b1c1"
+      sha256 "6405385f3db8cd12eea1696f65dcc1f5acce0d25b00564dba53b0b1cbec7a7d4"
     end
   end
 
