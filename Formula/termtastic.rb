@@ -1,28 +1,28 @@
 class Termtastic < Formula
   desc "Feature-rich Meshtastic console client"
   homepage "https://github.com/acelot/termtastic"
-  version "1.0.0-rc.2"
+  version "1.0.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-aarch64-apple-darwin.tar.gz"
-      sha256 "533d9e08c6095033347be462e9bb436feae68f9d0eb4e99121b51bc1f8198a53"
+      url "https://github.com/acelot/termtastic/releases/download/v1.0.0/termtastic-aarch64-apple-darwin.tar.gz"
+      sha256 "ce6dd94d166838dfbacec7dd852eaa40a818f4ea02130801e42be7a852d9c18b"
     end
     on_intel do
-      url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-x86_64-apple-darwin.tar.gz"
-      sha256 "715939f45595358ca36c36a53766b552fec78ffb01b2dbfb6adef7728e7c6303"
+      url "https://github.com/acelot/termtastic/releases/download/v1.0.0/termtastic-x86_64-apple-darwin.tar.gz"
+      sha256 "1c7ced7c778e318cd49f2802b65d2c63b55e69865c32bcdfd8feca7c3ab36d9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cb22d9848363d8d4ffa1e44f0aeeb6424f48b9b903f7aca39d195f96446d264c"
+      url "https://github.com/acelot/termtastic/releases/download/v1.0.0/termtastic-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "638e33137f4082c431cae005583c52f8ddf91ba27f021f86bed2d059dcc4ce80"
     end
     on_intel do
-      url "https://github.com/acelot/termtastic/releases/download/v1.0.0-rc.2/termtastic-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6405385f3db8cd12eea1696f65dcc1f5acce0d25b00564dba53b0b1cbec7a7d4"
+      url "https://github.com/acelot/termtastic/releases/download/v1.0.0/termtastic-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "50928f3a79cfed1fe9b0d59785b6227f7ef4f497daba9f014c9cd11bc29a4b9c"
     end
   end
 
